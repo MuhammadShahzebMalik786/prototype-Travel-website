@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderPak | Discover Pakistan</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-poppins bg-gray-50 text-gray-800 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-mountain-sun text-green-500 text-3xl"></i>
+                    <span class="font-bold text-2xl text-white tracking-wider custom-logo">WanderPak</span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-white hover:text-green-400 font-semibold transition">Home</a>
+                    <a href="#destinations" class="text-white hover:text-green-400 font-semibold transition">Destinations</a>
+                    <a href="#offers" class="text-white hover:text-green-400 font-semibold transition">Special Offers</a>
+                    <a href="#contact" class="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-full font-semibold transition transform hover:scale-105 shadow-lg">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative py-32 lg:py-48 bg-cover bg-center min-h-screen flex items-center justify-center opacity-0 animate-fade-in" style="background-image: url('https://picsum.photos/id/1018/1920/1080');">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 drop-shadow-lg slide-up-1">Explore the Unseen Beauty of Pakistan</h1>
+            <p class="text-xl md:text-2xl mb-10 drop-shadow-md slide-up-2">From the majestic peaks of the North to the serene shores of the South.</p>
+            <div class="slide-up-3">
+                <a href="#destinations" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-bold transition transform hover:scale-105 shadow-[0_0_20px_rgba(34,197,94,0.4)] inline-block">Start Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section id="destinations" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-scroll">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Breathtaking Destinations</h2>
+                <div class="h-1 w-24 bg-green-500 mx-auto rounded"></div>
+                <p class="mt-4 text-gray-500 text-lg">Curated experiences across the diverse landscapes of Pakistan.</p>
+            </div>
+
+            <!-- Northern Areas -->
+            <h3 class="text-3xl font-bold text-gray-800 mb-8 flex items-center gap-3 fade-in-scroll">
+                <i class="fa-solid fa-snowflake text-blue-400"></i> Northern Wonders
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-20">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-card fade-in-scroll cursor-pointer border border-gray-100">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://picsum.photos/id/1015/800/600" alt="Hunza Valley" class="w-full h-full object-cover transition duration-700 transform hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-white px-3 py-1 rounded-full text-sm font-bold text-gray-800 shadow">7 Days</div>
+                    </div>
+                    <div class="p-6 relative">
+                        <div class="absolute -top-6 right-6 bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg rating-badge">
+                            <i class="fa-solid fa-star text-sm mr-1"></i> 5.0
+                        </div>
+                        <h4 class="text-2xl font-bold mb-2">Hunza Valley Expedition</h4>
+                        <p class="text-gray-500 mb-4 text-sm"><i class="fa-solid fa-location-dot text-green-500 mr-2"></i>Gilgit-Baltistan</p>
+                        <ul class="text-sm text-gray-600 mb-6 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Luxury Transport included</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Premium Hotels</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Guided Tours</li>
+                        </ul>
+                        <div class="flex justify-between items-center border-t pt-4">
+                            <div>
+                                <span class="text-xs text-gray-400 block">Starting from</span>
+                                <span class="text-2xl font-bold text-green-600">PKR 450</span>
+                            </div>
+                            <button class="text-green-500 hover:text-green-700 font-bold flex items-center gap-2">View Details <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-card fade-in-scroll cursor-pointer border border-gray-100" style="animation-delay: 0.2s;">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://picsum.photos/id/1036/800/600" alt="Skardu" class="w-full h-full object-cover transition duration-700 transform hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-white px-3 py-1 rounded-full text-sm font-bold text-gray-800 shadow">5 Days</div>
+                    </div>
+                    <div class="p-6 relative">
+                        <div class="absolute -top-6 right-6 bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg rating-badge">
+                            <i class="fa-solid fa-star text-sm mr-1"></i> 4.8
+                        </div>
+                        <h4 class="text-2xl font-bold mb-2">Skardu & Deosai Plains</h4>
+                        <p class="text-gray-500 mb-4 text-sm"><i class="fa-solid fa-location-dot text-green-500 mr-2"></i>Gilgit-Baltistan</p>
+                        <ul class="text-sm text-gray-600 mb-6 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Jeep Safari</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Camping Experience</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Meals Included</li>
+                        </ul>
+                        <div class="flex justify-between items-center border-t pt-4">
+                            <div>
+                                <span class="text-xs text-gray-400 block">Starting from</span>
+                                <span class="text-2xl font-bold text-green-600">PKR 380</span>
+                            </div>
+                            <button class="text-green-500 hover:text-green-700 font-bold flex items-center gap-2">View Details <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-card fade-in-scroll cursor-pointer border border-gray-100" style="animation-delay: 0.4s;">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://picsum.photos/id/1044/800/600" alt="Fairy Meadows" class="w-full h-full object-cover transition duration-700 transform hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-white px-3 py-1 rounded-full text-sm font-bold text-gray-800 shadow">4 Days</div>
+                    </div>
+                    <div class="p-6 relative">
+                        <div class="absolute -top-6 right-6 bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg rating-badge">
+                            <i class="fa-solid fa-star text-sm mr-1"></i> 4.9
+                        </div>
+                        <h4 class="text-2xl font-bold mb-2">Fairy Meadows Trek</h4>
+                        <p class="text-gray-500 mb-4 text-sm"><i class="fa-solid fa-location-dot text-green-500 mr-2"></i>Nanga Parbat Base</p>
+                        <ul class="text-sm text-gray-600 mb-6 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Expert Guides</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Bonfire Nights</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Photography Tour</li>
+                        </ul>
+                        <div class="flex justify-between items-center border-t pt-4">
+                            <div>
+                                <span class="text-xs text-gray-400 block">Starting from</span>
+                                <span class="text-2xl font-bold text-green-600">PKR 290</span>
+                            </div>
+                            <button class="text-green-500 hover:text-green-700 font-bold flex items-center gap-2">View Details <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Southern Areas -->
+            <h3 class="text-3xl font-bold text-gray-800 mb-8 flex items-center gap-3 fade-in-scroll">
+                <i class="fa-solid fa-water text-cyan-500"></i> Southern Horizons
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-card fade-in-scroll cursor-pointer flex flex-col md:flex-row border border-gray-100">
+                    <div class="relative overflow-hidden w-full md:w-2/5 h-64 md:h-auto">
+                        <img src="https://picsum.photos/id/1050/800/600" alt="Gwadar" class="w-full h-full object-cover transition duration-700 transform hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-cyan-500 text-white px-3 py-1 rounded-full text-xs font-bold shadow uppercase tracking-wide">Trending</div>
+                    </div>
+                    <div class="p-8 w-full md:w-3/5 flex flex-col justify-center">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-2xl font-bold">Makran Coastal Highway</h4>
+                            <div class="flex text-yellow-400 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                        </div>
+                        <p class="text-gray-500 mb-4 text-sm"><i class="fa-solid fa-location-dot text-cyan-500 mr-2"></i>Balochistan Coast</p>
+                        <p class="text-gray-600 text-sm mb-6 leading-relaxed">Experience the stunning contrast of golden deserts meeting the deep blue Arabian Sea. Includes visits to Ormara, Kund Malir beach, and the Princes of Hope.</p>
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4 mt-auto">
+                            <div>
+                                <span class="text-2xl font-bold text-cyan-600">PKR 210</span>
+                                <span class="text-xs text-gray-400">/ 3 Days</span>
+                            </div>
+                            <button class="bg-cyan-50 text-cyan-600 hover:bg-cyan-500 hover:text-white px-5 py-2 rounded-full font-semibold transition">Explore</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover-card fade-in-scroll cursor-pointer flex flex-col md:flex-row border border-gray-100" style="animation-delay: 0.2s;">
+                    <div class="relative overflow-hidden w-full md:w-2/5 h-64 md:h-auto">
+                        <img src="https://picsum.photos/id/1047/800/600" alt="Karachi" class="w-full h-full object-cover transition duration-700 transform hover:scale-110">
+                    </div>
+                    <div class="p-8 w-full md:w-3/5 flex flex-col justify-center">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-2xl font-bold">Karachi City & Beach Tour</h4>
+                            <div class="flex text-yellow-400 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        </div>
+                        <p class="text-gray-500 mb-4 text-sm"><i class="fa-solid fa-location-dot text-cyan-500 mr-2"></i>Sindh</p>
+                        <p class="text-gray-600 text-sm mb-6 leading-relaxed">Dive into the bustling life of the metropolis. Enjoy French Beach private huts, deep-sea fishing, and historic architecture tours.</p>
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4 mt-auto">
+                            <div>
+                                <span class="text-2xl font-bold text-cyan-600">PKR 150</span>
+                                <span class="text-xs text-gray-400">/ 2 Days</span>
+                            </div>
+                            <button class="bg-cyan-50 text-cyan-600 hover:bg-cyan-500 hover:text-white px-5 py-2 rounded-full font-semibold transition">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="py-24 bg-gray-900 text-white relative overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute top-0 right-0 -m-32 w-96 h-96 bg-green-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+        <div class="absolute bottom-0 left-0 -m-32 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 fade-in-scroll">
+                <span class="text-green-400 font-bold tracking-wider uppercase text-sm">Limited Time Deals</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-2 mb-4">Exclusive Tour Offers</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Book now and save big on your upcoming adventures. These stylized packages won't last forever!</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Offer 1 -->
+                <div class="group relative rounded-3xl overflow-hidden shadow-2xl fade-in-scroll bg-black">
+                    <img src="https://picsum.photos/id/1043/1000/800" alt="Northern Pakistan" class="w-full h-80 object-cover opacity-60 group-hover:opacity-40 transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
+                    
+                    <div class="absolute top-6 left-6 bg-red-500 text-white px-4 py-1 rounded-full font-bold shadow-lg flex items-center gap-2">
+                        <i class="fa-solid fa-fire"></i> 30% OFF
+                    </div>
+
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-3xl font-bold mb-2">The Ultimate North Combo</h3>
+                        <p class="text-gray-300 mb-4 line-clamp-2">Hunza, Skardu, and Fairy Meadows wrapped into one epic 14-day premium experience.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-gray-400 line-through text-sm">PKR 1,200</span>
+                                <span class="text-3xl font-bold text-green-400">PKR 840</span>
+                            </div>
+                            <button class="bg-white text-gray-900 hover:bg-green-500 hover:text-white px-6 py-2 rounded-full font-bold transition shadow-lg">Claim Offer</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Offer 2 -->
+                <div class="group relative rounded-3xl overflow-hidden shadow-2xl fade-in-scroll bg-black" style="animation-delay: 0.2s;">
+                    <img src="https://picsum.photos/id/1053/1000/800" alt="Southern Pakistan" class="w-full h-80 object-cover opacity-60 group-hover:opacity-40 transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
+                    
+                    <div class="absolute top-6 left-6 bg-blue-500 text-white px-4 py-1 rounded-full font-bold shadow-lg flex items-center gap-2">
+                        <i class="fa-solid fa-clock"></i> Flash Sale
+                    </div>
+
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-3xl font-bold mb-2">Coastal Weekend Getaway</h3>
+                        <p class="text-gray-300 mb-4 line-clamp-2">Complete Makran coastal highway trip with luxury camping and water sports.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-gray-400 line-through text-sm">PKR 300</span>
+                                <span class="text-3xl font-bold text-blue-400">PKR 220</span>
+                            </div>
+                            <button class="bg-white text-gray-900 hover:bg-blue-500 hover:text-white px-6 py-2 rounded-full font-bold transition shadow-lg">Claim Offer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-mountain-sun text-green-500 text-2xl"></i>
+                    <span class="font-bold text-xl text-white">WanderPak</span>
+                </div>
+                <p class="text-sm">Providing exceptional travel experiences and stylized adventures across Pakistan's most beautiful destinations.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#home" class="hover:text-green-500 transition">Home</a></li>
+                    <li><a href="#destinations" class="hover:text-green-500 transition">Destinations</a></li>
+                    <li><a href="#offers" class="hover:text-green-500 transition">Offers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Contact Info</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fa-solid fa-phone mr-2"></i> +92 300 1234567</li>
+                    <li><i class="fa-solid fa-envelope mr-2"></i> info@wanderpak.com</li>
+                    <li><i class="fa-solid fa-location-dot mr-2"></i> Islamabad, Pakistan</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Newsletter</h4>
+                <div class="flex">
+                    <input type="email" placeholder="Email address" class="bg-gray-900 border border-gray-700 px-4 py-2 rounded-l-lg w-full focus:outline-none focus:border-green-500 text-white">
+                    <button class="bg-green-500 text-white px-4 py-2 rounded-r-lg hover:bg-green-600 transition"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-sm mt-12 pt-8 border-t border-gray-800">
+            &copy; 2026 WanderPak Prototype. Designed for Client.
+        </div>
+    </footer>
+
+    <!-- Custom Scripts for Animation -->
+    <script src="script.js"></script>
+</body>
+</html>
